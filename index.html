@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Super Calculadora</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Os botões de navegação -->
+    <div class="itens" id="row1">
+        <button id="button-juros" class="item">Juros</button>
+        <button id="button-bhaskara" class="item">Bhaskara</button>
+    </div>
+    <div class="itens">
+        <button id="button-shapes" class="item">Formas</button>
+        <button id="button-medidas" class="item">Medidas</button>
+    </div>
+    <div class="itens">
+        <button id="button-calculadora" class="item">Calculadora</button>
+    </div>
+    
+    <!-- Container principal onde o conteúdo será carregado -->
+    <div id="container-calc"></div>
+    
+    <!-- Incluir todos os módulos -->
+    <script src="modules/core.js"></script>
+    <script src="modules/calculator.js"></script>
+    <script src="modules/interest.js"></script>
+    <script src="modules/bhaskara.js"></script>
+    <script src="modules/shapes.js"></script>
+    <script src="modules/converter.js"></script>
+    <script src="modules/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,845 @@
+/* EXATAMENTE o mesmo CSS do original */
+:root {
+    --body-color-dark: #111111;
+    --text-color-dark: #fff;
+    --background-color-dark: #242424;
+    --blue-dark: #038282;
+}
+
+* {
+    font-family: 'Poppins', sans-serif;
+    margin: 0 auto;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--body-color-dark);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 35px 0;
+}
+
+#row1 {
+    margin-top: 0;
+}
+
+.itens {
+    display: flex;
+    margin-top: 20px;
+    justify-content: space-between;
+    width: 100%;
+}
+
+.item {
+    width: 100%;
+    height: 70px;
+    margin: 0 10px;
+    color: var(--text-color-dark);
+    background-color: var(--background-color-dark);
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 20px;
+}
+
+#container-calc {
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+
+#output {
+    color: var(--text-color-dark);
+    background-color: var(--background-color-dark);
+    height: 40px;
+    width: 100%;
+    border: none;
+    margin-bottom: 10px;
+    text-align: right;
+    font-size: 22px;
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+.row {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 10px;
+    width: 100%;
+}
+
+.row button {
+    border: none;
+    background-color: var(--background-color-dark);
+    color: var(--text-color-dark);
+    width: 100%;
+    margin: 0 2px;
+    height: 50px;
+    cursor: pointer;
+    font-size: 15px;
+    border-radius: 10px;
+}
+
+#calculate {
+    background-color: var(--blue-dark);
+}
+
+#info-container {
+    display: flex;
+    margin-top: 20px;
+}
+
+#info-container div {
+    margin: 20px 0;
+}
+
+.containers {
+    display: flex;
+}
+
+.selectj {
+    width: auto;
+    color: var(--text-color-dark);
+    background-color: var(--background-color-dark);
+    border: none;
+    border-radius: 5px;
+    margin-left: 5px;
+    cursor: pointer;
+}
+
+.input-j {
+    background-color: var(--background-color-dark);
+    color: var(--text-color-dark);
+    border: none;
+    border-radius: 5px;
+    padding: 0 5px;
+    height: 35px;
+}
+
+#button-container {
+    margin: 10px;
+    display: flex;
+    justify-content: space-around;
+}
+
+#button-container button {
+    width: auto;
+    padding: 5px 15px;
+    cursor: pointer;
+}
+
+#sbutton {
+    width: auto;
+    padding: 0 10px;
+    cursor: pointer;
+}
+
+#button-container * {
+    color: var(--text-color-dark);
+    background-color: var(--background-color-dark);
+    border: none;
+    border-radius: 5px;
+}
+
+#container2 {
+    display: flex;
+    align-items: center;
+    margin-top: 40px;
+    width: 80%;
+}
+
+@media screen and (max-width : 768px) {
+    #container2 {
+        flex-direction: column;
+        margin-top: 0;
+    }
+}
+
+.container-result {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--blue-dark);
+    color: var(--text-color-dark);
+    width: 100%;
+    height: 50px;
+    margin: 10px 10px;
+    max-width: 1000px;
+    border-radius: 7px;
+}
+
+.container-result span {
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+    font-size: medium;
+}
+
+#input-containerx {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 80%;
+    margin-top: 20px;
+}
+
+#input-containerx input {
+    max-width: 200px;
+    margin: 10px 20px;
+    background-color: var(--background-color-dark);
+    color: var(--text-color-dark);
+    border: none;
+    border-radius: 5px;
+    height: 35px;
+    font-size: 15px;
+    padding: 0 10px;
+    margin-bottom: 20px;
+}
+
+#button-containerx button {
+    margin: 15px 20px;
+    max-width: 150px;
+    border: none;
+    border-radius: 5px;
+    background-color: var(--background-color-dark);
+    color: var(--text-color-dark);
+    cursor: pointer;
+    padding: 5px 15px;
+}
+
+#button-containerx {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50%;
+}
+
+@media screen and (max-width : 768px) {
+    #button-containerx {
+        width: 80%;
+    }
+
+    #resultx {
+        flex-direction: column;
+    }
+}
+
+#resultx {
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+    width: 80%;
+}
+
+.container-resultx {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--blue-dark);
+    width: 90%;
+    height: 50px;
+    margin: 10px 10px;
+    max-width: 1000px;
+    border-radius: 7px;
+}
+
+.container-resultx span {
+    width: 90%;
+    text-align: center;
+    padding: 10px;
+    font-size: medium;
+    color: var(--text-color-dark);
+}
+
+.shape-container {
+    align-items: left;
+    width: auto;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: flex-start;
+    width: 100%;
+}
+
+@media screen and (max-width: 768px) {
+    #container-triangle-angle {
+        flex-direction: column;
+    }
+}
+
+.shape-button {
+    background-color: var(--background-color-dark);
+    color: var(--text-color-dark);
+    border: none;
+    border-radius: 5px;
+    width: 100%;
+    height: auto;
+    padding: 10px 20px;
+    cursor: pointer;
+    margin: 15px 10px;
+    font-size: 16px;
+    text-align: center;
+}
+
+#input-containers {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#input-containers input {
+    background-color: var(--background-color-dark);
+    color: var(--text-color-dark);
+    border: none;
+    border-radius: 5px;
+    margin: 25px 10px;
+    padding: 5px 10px;
+}
+
+#button-containers {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#button-containers button {
+    background-color: var(--background-color-dark);
+    color: var(--text-color-dark);
+    border: none;
+    border-radius: 5px;
+    margin: 5px 25px;
+    padding: 5px 25px;
+    max-width: 250px;
+    cursor: pointer;
+}
+
+#result-containers {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    width: 90%;
+}
+
+#container-triangle-angle {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+#ap-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+#ap-container2 {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.shape-select {
+    background-color: var(--background-color-dark);
+    color: var(--text-color-dark);
+    border: none;
+    width: auto;
+    height: 30px;
+    border-radius: 5px;
+}
+
+.input-containerrt {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#idinput-containerrt {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin-bottom: 10px;
+}
+
+.input-containerrt input {
+    background-color: var(--background-color-dark);
+    color: var(--text-color-dark);
+    border: none;
+    border-radius: 5px;
+    margin: 10px 10px;
+    padding: 5px 10px;
+}
+
+#button-calculadora {
+    background-color: var(--blue-dark);
+}
+
+#select-type {
+    background-color: var(--background-color-dark);
+    color: var(--text-color-dark);
+    border: none;
+    border-radius: 5px;
+    padding: 5px;
+    font-size: 16px;
+    margin: 20px 0;
+    cursor: pointer;
+}
+
+#input-containerc {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#input-containerc {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+#input-unid {
+    background-color: var(--background-color-dark);
+    color: var(--text-color-dark);
+    border: none;
+    border-radius: 5px;
+    padding: 5px;
+    margin-right: 5px;
+}
+
+#unidselect {
+    background-color: var(--background-color-dark);
+    color: var(--text-color-dark);
+    border: none;
+    border-radius: 5px;
+    padding: 5px;
+    width: auto;
+    margin-left: 5px;
+    cursor: pointer;
+}
+
+#container-resultc {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.container-resultc {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--blue-dark);
+    width: 90%;
+    height: 50px;
+    margin: 10px 10px;
+    max-width: 1000px;
+    border-radius: 7px;
+}
+
+.container-resultc span {
+    width: 90%;
+    text-align: center;
+    padding: 10px;
+    font-size: medium;
+    color: var(--text-color-dark);
+}
+
+.hide {
+    visibility: hidden;
+}
+
+#container-shape {
+    margin: 25px;
+    margin-bottom: 15px;
+}
+
+#square-shapel {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    border-radius: 5px;
+    width: 100px;
+    height: 100px;
+    background-color: var(--text-color-dark);
+}
+
+#black-squarel {
+    display: flex;
+    justify-content: end;
+    align-items: flex-end;
+    border-radius: 5px;
+    width: 92px;
+    height: 86px;
+    background-color: var(--body-color-dark);
+}
+
+#blue-borderl {
+    border-radius: 5px;
+    width: 100px;
+    height: 8px;
+    margin: 0;
+    background-color: var(--blue-dark);
+}
+
+#square-shapea {
+    border-radius: 5px;
+    width: 100px;
+    height: 100px;
+    background-color: var(--blue-dark);
+}
+
+#square-shapep {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+    width: 100px;
+    height: 100px;
+    background-color: var(--blue-dark);
+}
+
+#black-squarep {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 5px;
+    width: 92px;
+    height: 92px;
+    background-color: var(--body-color-dark);
+}
+
+#shape-rectangle {
+    border-radius: 5px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 220px;
+    height: 100px;
+    background-color: var(--text-color-dark);
+    margin: 0;
+}
+
+#black-rectangle {
+    border-radius: 5px;
+    width: 213px;
+    height: 93px;
+    background-color: var(--body-color-dark);
+}
+
+#cs-rectangle {
+    width: auto;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+#rectangle-texta {
+    color: var(--text-color-dark);
+    font-size: 20px;
+    margin: 0;
+    width: auto;
+    margin-right: 15px;
+}
+
+#rectangle-textb {
+    color: var(--text-color-dark);
+    font-size: 20px;
+    margin: 0;
+    width: auto;
+    margin-top: 10px;
+}
+
+#cs-rectangle2 {
+    width: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+#shape-trapezio {
+    width: 200px;
+    height: 100px;
+    background-color: var(--text-color-dark);
+    clip-path: polygon(0% 100%, 17.5% 0%, 82.5% 0%, 100% 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 5px;
+}
+
+#black-trapezio {
+    border-radius: 5px;
+    width: 192px;
+    height: 92px;
+    background-color: var(--body-color-dark);
+    clip-path: polygon(0% 100%, 17.5% 0%, 82.5% 0%, 100% 100%);
+}
+
+#white-line {
+    width: 3px;
+    height: 100px;
+    background-color: var(--text-color-dark);
+    margin-right: 150px;
+    display: flex;
+}
+
+#trapezio-texta {
+    color: var(--text-color-dark);
+    font-size: 20px;
+    margin: 0;
+    width: auto;
+    margin-bottom: 5px;
+}
+
+#trapezio-textb {
+    color: var(--text-color-dark);
+    font-size: 20px;
+    margin: 0;
+    width: auto;
+    margin-top: 10px;
+}
+
+#trapezio-texth {
+    color: var(--text-color-dark);
+    font-size: 20px;
+    margin: 0;
+    width: auto;
+    margin-top: 10px;
+    padding: 10px;
+}
+
+#container-trapezio {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#shape-triangle {
+    background-color: var(--text-color-dark);
+    clip-path: polygon(50% 0, 100% 100%, 0 100%);
+    width: 110px;
+    height: 110px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+}
+
+#shape-triangle div {
+    background-color: var(--body-color-dark);
+    clip-path: polygon(50% 0, 100% 100%, 0 100%);
+    width: 95px;
+    height: 103px;
+}
+
+#container1-triangle {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    margin: auto;
+}
+
+#triangle-texta {
+    color: var(--text-color-dark);
+    margin: 0;
+    text-align: end;
+}
+
+#triangle-textc {
+    color: var(--text-color-dark);
+    margin: 0;
+    text-align: start;
+}
+
+#triangle-textb {
+    color: var(--text-color-dark);
+    margin: 0;
+    text-align: center;
+    margin-top: 20px;
+}
+
+#shape-rt {
+    background-color: var(--text-color-dark);
+    width: 202px;
+    height: 100px;
+    clip-path: polygon(0 0, 100% 100%, 0 100%);
+    display: flex;
+}
+
+#shape-rt div {
+    margin-top: 7px;
+    margin-right: 9px;
+    background-color: var(--body-color-dark);
+    width: 190px;
+    height: 90px;
+    clip-path: polygon(0 0, 100% 100%, 0 100%);
+}
+
+#container1rt {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 230px;
+}
+
+#rttexta {
+    color: var(--text-color-dark);
+}
+
+#rttextb {
+    color: var(--text-color-dark);
+    text-align: center;
+    margin-top: 15px;
+}
+
+#shape-pentagonl {
+    width: 137.5px;
+    height: 130px;
+    background-color: var(--text-color-dark);
+    clip-path: polygon(50% 0, 100% 38%, 81% 100%, 19% 100%, 0 38%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+#blue-rowl {
+    background-color: var(--blue-dark);
+    width: 100%;
+    height: 5px;
+}
+
+#black-pentagonl {
+    text-align: center;
+    width: 130.5px;
+    height: 120px;
+    background-color: var(--body-color-dark);
+    clip-path: polygon(50% 0, 100% 38%, 81% 100%, 19% 100%, 0 38%);
+}
+
+#shape-pentagona {
+    width: 137.5px;
+    height: 130px;
+    background-color: var(--blue-dark);
+    clip-path: polygon(50% 0, 100% 38%, 81% 100%, 19% 100%, 0 38%);
+}
+
+#shape-pentagonp {
+    width: 137.5px;
+    height: 130px;
+    background-color: var(--blue-dark);
+    clip-path: polygon(50% 0, 100% 38%, 81% 100%, 19% 100%, 0 38%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#shape-pentagonp div {
+    width: 130.5px;
+    height: 123px;
+    background-color: var(--body-color-dark);
+    clip-path: polygon(50% 0, 100% 38%, 81% 100%, 19% 100%, 0 38%);
+}
+
+#shape-circlea {
+    background-color: var(--blue-dark);
+    width: 130px;
+    height: 130px;
+    border-radius: 100%;
+}
+
+#shape-circlec {
+    background-color: var(--blue-dark);
+    width: 130px;
+    height: 130px;
+    border-radius: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#shape-circlec div {
+    background-color: var(--body-color-dark);
+    width: 122px;
+    height: 122px;
+    border-radius: 100%;
+}
+
+#shape-circler {
+    background-color: var(--text-color-dark);
+    width: 130px;
+    height: 130px;
+    border-radius: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#shape-circler div {
+    background-color: var(--body-color-dark);
+    width: 122px;
+    height: 122px;
+    border-radius: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+#shape-circler div div {
+    background-color: var(--blue-dark);
+    width: 3px;
+    height: 50%;
+    margin: 28px;
+    border-radius: 0;
+    transform: rotate(90deg);
+    border-radius: 5px;
+}
+
+#shape-circled {
+    background-color: var(--text-color-dark);
+    width: 130px;
+    height: 130px;
+    border-radius: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#shape-circled div {
+    background-color: var(--body-color-dark);
+    width: 122px;
+    height: 122px;
+    border-radius: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+}
+
+#shape-circled div div {
+    background-color: var(--blue-dark);
+    width: 3px;
+    height: 100%;
+    border-radius: 0;
+    transform: rotate(90deg);
+    border-radius: 5px;
+}
